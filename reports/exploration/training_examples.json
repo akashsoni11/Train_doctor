@@ -1,0 +1,125 @@
+[
+  {
+    "source_id": "31556268_correct_0001.csv",
+    "plot": "trace_1.png",
+    "prefix": [
+      {
+        "epoch": "0",
+        "train_loss": "0.25085991621017456",
+        "val_loss": "0.2644820809364319",
+        "mean_gradient": "0.011430526",
+        "gradient_std": "0.005111426"
+      },
+      {
+        "epoch": "1",
+        "train_loss": "0.25039470195770264",
+        "val_loss": "0.26418691873550415",
+        "mean_gradient": "0.0063066026",
+        "gradient_std": "0.002543957"
+      },
+      {
+        "epoch": "2",
+        "train_loss": "0.25048235058784485",
+        "val_loss": "0.26404398679733276",
+        "mean_gradient": "0.007894328",
+        "gradient_std": "0.0035866625"
+      },
+      {
+        "epoch": "3",
+        "train_loss": "0.249330535531044",
+        "val_loss": "0.26389122009277344",
+        "mean_gradient": "0.005174078",
+        "gradient_std": "0.0024507951"
+      },
+      {
+        "epoch": "4",
+        "train_loss": "0.25074687600135803",
+        "val_loss": "0.2639079988002777",
+        "mean_gradient": "0.008966011",
+        "gradient_std": "0.0035637468"
+      }
+    ]
+  },
+  {
+    "source_id": "31556268_Hyperparameter_0001.csv",
+    "plot": "trace_2.png",
+    "prefix": [
+      {
+        "epoch": "0",
+        "train_loss": "0.26131686568260193",
+        "val_loss": "0.23494625091552734",
+        "mean_gradient": "0.028949596",
+        "gradient_std": "0.016482653"
+      },
+      {
+        "epoch": "1",
+        "train_loss": "0.26117652654647827",
+        "val_loss": "0.2353222370147705",
+        "mean_gradient": "0.031203408",
+        "gradient_std": "0.016835408"
+      },
+      {
+        "epoch": "2",
+        "train_loss": "0.2588697373867035",
+        "val_loss": "0.23566778004169464",
+        "mean_gradient": "0.024736473",
+        "gradient_std": "0.013609873"
+      },
+      {
+        "epoch": "3",
+        "train_loss": "0.2583453357219696",
+        "val_loss": "0.2359335869550705",
+        "mean_gradient": "0.020965518",
+        "gradient_std": "0.011467898"
+      },
+      {
+        "epoch": "4",
+        "train_loss": "0.257033109664917",
+        "val_loss": "0.2362421303987503",
+        "mean_gradient": "0.021604922",
+        "gradient_std": "0.011605485"
+      }
+    ]
+  },
+  {
+    "source_id": "31556268_Hyperparameter_0002.csv",
+    "plot": "trace_3.png",
+    "prefix": [
+      {
+        "epoch": "0",
+        "train_loss": "0.36832666397094727",
+        "val_loss": "0.30511078238487244",
+        "mean_gradient": "0.061551787",
+        "gradient_std": "0.036928453"
+      },
+      {
+        "epoch": "1",
+        "train_loss": "0.35506507754325867",
+        "val_loss": "0.30335885286331177",
+        "mean_gradient": "0.064335674",
+        "gradient_std": "0.036267072"
+      },
+      {
+        "epoch": "2",
+        "train_loss": "0.33854085206985474",
+        "val_loss": "0.3017894923686981",
+        "mean_gradient": "0.05840093",
+        "gradient_std": "0.033426013"
+      },
+      {
+        "epoch": "3",
+        "train_loss": "0.3491213619709015",
+        "val_loss": "0.30041298270225525",
+        "mean_gradient": "0.06485522",
+        "gradient_std": "0.035716668"
+      },
+      {
+        "epoch": "4",
+        "train_loss": "0.3468915522098541",
+        "val_loss": "0.29920655488967896",
+        "mean_gradient": "0.06421483",
+        "gradient_std": "0.033253204"
+      }
+    ]
+  }
+]

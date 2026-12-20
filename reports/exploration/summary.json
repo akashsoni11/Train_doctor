@@ -1,0 +1,48 @@
+{
+  "total_runs": 14227,
+  "epoch_rows": 719560,
+  "run_length": {
+    "minimum": 1,
+    "median": 50,
+    "maximum": 873
+  },
+  "mutation_families": {
+    "Hyperparameter": 2571,
+    "Layer": 1335,
+    "Loss": 2148,
+    "Optimization": 1240,
+    "Regularization": 254,
+    "Weight": 1985,
+    "Activation": 312
+  },
+  "observed_program_architectures": {
+    "FNN": 16,
+    "CNN": 13,
+    "RNN": 30
+  },
+  "metadata_seed_rows": 60,
+  "observed_programs": 59,
+  "prefix_cell_counts": {
+    "train_loss": {
+      "finite": 71327,
+      "non_finite": 826
+    },
+    "val_loss": {
+      "finite": 71331,
+      "non_finite": 822
+    },
+    "mean_gradient": {
+      "finite": 71412,
+      "non_finite": 741
+    },
+    "gradient_std": {
+      "finite": 71412,
+      "non_finite": 741
+    }
+  },
+  "selected_training_examples": [
+    "31556268_correct_0001.csv",
+    "31556268_Hyperparameter_0001.csv",
+    "31556268_Hyperparameter_0002.csv"
+  ]
+}
