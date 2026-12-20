@@ -1,0 +1,42 @@
+{
+  "task": "mutation_label_prediction",
+  "source": "Deep4ge",
+  "source_url": "https://github.com/SigmaJahan/deep4ge",
+  "source_revision": "67ca7b72a610ba9f1f4bd7f2cb41d0646c66a30b",
+  "epochs": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "target": "is_faulty",
+  "target_meaning": "Source mutation indicator, not verified failure",
+  "group_key": "so_id",
+  "group_key_status": "Verified against source provenance, seed metadata, seed filenames and manifest IDs; cross-program semantic code similarity not assessed",
+  "metrics": [
+    "train_loss",
+    "val_loss",
+    "mean_gradient",
+    "gradient_std"
+  ],
+  "cohorts": [
+    "complete_prefix",
+    "short_run",
+    "incomplete_record"
+  ],
+  "baseline_false_positive_budget": 0.05,
+  "budget_status": "Initial project default; freeze before model selection",
+  "no_qualifying_threshold": "Report no qualifying operating point; do not relax budget",
+  "symptom_labels": [
+    "present",
+    "assessed_absent",
+    "unknown"
+  ],
+  "split_fractions": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "split_status": "Frozen in data/manifests/splits.csv; whole programs, including excluded runs, retain one split"
+}

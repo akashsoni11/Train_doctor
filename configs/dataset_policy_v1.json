@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "seed": 20261220,
+  "group_key": "so_id",
+  "target_group_counts": {"train": 41, "validation": 9, "test": 9},
+  "split_selection": "First seeded permutation with all mutation families and both binary labels in each eligible split; at most 10000 attempts. No metric values or model results used.",
+  "ambiguous_epochs": "Quarantine any log flagged by the audit; never average, reorder or select a restart segment automatically. Includes full-log ordering problems after cutoff; conservative v1 coverage limitation.",
+  "exact_duplicates": "Keep lexicographically first source ID when labels agree; quarantine all members on conflicting labels. Refuse split creation if identical traces span source programs until lineage is reviewed.",
+  "short_runs": "Retain in coverage index; exclude from five-epoch primary benchmark; cause unknown.",
+  "symptoms": "Unknown until independent review",
+  "overwrite": "Refuse to change an existing split manifest; identical regeneration is allowed."
+}
